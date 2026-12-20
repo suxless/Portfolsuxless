@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import "@fontsource/kanit/latin-300.css";
+@import "@fontsource/kanit/latin-400.css";
+@import "@fontsource/kanit/latin-500.css";
+@import "@fontsource/kanit/latin-600.css";
+@import "@fontsource/kanit/latin-700.css";
+@import "@fontsource/kanit/latin-800.css";
+@import "@fontsource/kanit/latin-900.css";
+@import "@fontsource-variable/manrope/index.css";
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html,
+  body,
+  #root {
+    background: #0c0c0c;
+    font-family: "Kanit", "Manrope Variable", sans-serif;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+.hero-heading {
+  background: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.contact {
+  background: linear-gradient(
+    123deg,
+    #18011f 7%,
+    #b600a8 37%,
+    #7621b0 72%,
+    #be4c00 100%
+  );
+  box-shadow:
+    0px 4px 4px rgba(181, 1, 167, 0.25),
+    4px 4px 12px #7721b1 inset;
+  outline: 2px solid white;
+  outline-offset: -3px;
+  transition:
+    filter 0.2s,
+    scale 0.2s;
+}
+.contact:hover {
+  filter: brightness(1.2);
+  scale: 1.04;
+}
+.contact:focus-visible {
+  outline-offset: 3px;
+}
+.project-grid {
+  grid-template-rows: clamp(130px, 16vw, 230px) clamp(160px, 22vw, 340px);
+}
+@media (min-width: 640px) {
+  .portrait {
+    max-width: min(62vh, 46vw);
+  }
+}
+@media (max-width: 1100px) {
+  #about {
+    padding-block: 170px;
+  }
+  .decoration {
+    max-width: 15vw;
+  }
+  .decoration:nth-child(even) {
+    bottom: 3%;
+  }
+}
+@media (max-width: 639px) {
+  #about {
+    padding-block: 135px;
+  }
+  .decoration {
+    max-width: 22vw;
+  }
+  .portrait {
+    max-width: 43vh;
+  }
+  nav,
+  nav a,
+  nav button {
+    font-size: clamp(10px, 3vw, 14px);
+  }
+}
+@media (max-width: 360px) {
+  .contact {
+    padding-inline: 1rem;
+  }
+  main > section:first-child > div:last-child {
+    padding-inline: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
