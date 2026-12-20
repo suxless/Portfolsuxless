@@ -22,9 +22,9 @@ export const projects: Project[] = [
   },
   {
     number: "03",
-    name: "Проект скоро",
-    category: "Скоро",
-    liveUrl: "",
-    images: ["work7.webp", "work8.webp", "work9.webp"],
+    name: "Oat & Ember — сайт кофейни",
+    category: "Лендинг · Next.js · Three.js",
+    liveUrl: "projects/oat/",
+    images: ["oat-bags.webp", "oat-menu.webp", "oat-hero.webp"],
   },
 ];
