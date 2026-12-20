@@ -15,10 +15,10 @@ export const projects: Project[] = [
   },
   {
     number: "02",
-    name: "Проект скоро",
-    category: "Скоро",
-    liveUrl: "",
-    images: ["work4.webp", "work5.webp", "work6.webp"],
+    name: "Audi S3 — конфигуратор автомобиля",
+    category: "Конфигуратор · Интерактив",
+    liveUrl: "projects/audi/",
+    images: ["audi-mobile.webp", "audi-car.webp", "audi-desktop.webp"],
   },
   {
     number: "03",
