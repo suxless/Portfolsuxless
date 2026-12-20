@@ -8,10 +8,10 @@ export interface Project {
 export const projects: Project[] = [
   {
     number: "01",
-    name: "Проект скоро",
-    category: "Скоро",
-    liveUrl: "",
-    images: ["work1.webp", "work2.webp", "work3.webp"],
+    name: "У дома — 3D-магазин молока",
+    category: "Интернет-магазин · Three.js",
+    liveUrl: "projects/store/",
+    images: ["store-mobile.webp", "store-hero.webp", "store-desktop.webp"],
   },
   {
     number: "02",

@@ -229,7 +229,7 @@ function AboutSection() {
           y={0}
           duration={0.9}
         >
-          <img src={`${src}.png`} loading="lazy" alt="" />
+          <img src={`/${src}.png`} loading="lazy" alt="" />
         </FadeIn>
       ))}
       <div className="relative flex flex-col items-center gap-10 sm:gap-14 md:gap-16">
